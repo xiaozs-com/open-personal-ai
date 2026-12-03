@@ -18,6 +18,8 @@
 
 ## 开始使用
 
+支持 Agent Skills 的工具可以从 [GitHub Releases](https://github.com/xiaozs-com/open-personal-ai/releases) 下载 Skill 安装包，也可以查看 [SKILL.md](SKILL.md)。安装后可以说「帮我搭建个人助手，先整理这周要跟进的事」。
+
 用一个总助管理个人事项、协调项目和其他 AI 助手。这个目录可以独立使用。准备一份副本，用能读写工作区的 AI 工具打开，并请它先读 [AGENTS.md](AGENTS.md)。
 
 1. 填写 [关于我](全局/关于我.md) 和 [目标和责任](全局/目标和责任.md)，先写完成日常任务所需的信息。
