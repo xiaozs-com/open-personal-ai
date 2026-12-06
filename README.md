@@ -20,6 +20,8 @@
 
 支持 Agent Skills 的工具可以从 [GitHub Releases](https://github.com/xiaozs-com/open-personal-ai/releases) 下载 Skill 安装包，也可以查看 [SKILL.md](SKILL.md)。安装后可以说「帮我搭建个人助手，先整理这周要跟进的事」。
 
+首次搭建时，先选一个长期使用的文件夹。Windows 有 D 盘时可用 `D:\MyAssistant`，macOS 可用 `~/MyAssistant`。空工作区首次初始化会创建协作约定、「关于我」「目标和责任」「当前事项」「待确认」和「收集与跟进」。个人与家庭、财务与资产、知识与研究等领域模板按需启用。
+
 用一个总助管理个人事项、协调项目和其他 AI 助手。这个目录可以独立使用。准备一份副本，用能读写工作区的 AI 工具打开，并请它先读 [AGENTS.md](AGENTS.md)。
 
 1. 填写 [关于我](全局/关于我.md) 和 [目标和责任](全局/目标和责任.md)，先写完成日常任务所需的信息。
